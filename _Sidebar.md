@@ -1,1 +1,12 @@
+* **[Comment contribuer](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
 * **[Instructions](https://github.com/ZenkoSan/FrenchTranslation/wiki/INSTRUCTIONS)**
+* **[Références](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
+    * **[Classes](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
+    * **[Carte](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
+    * **[Equipements](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
+    * **[Objets](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
+    * **[Recettes](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
+    * **[Tenues](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
+    * **[Compagnons](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
+    * **[Noms](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
+    * **[Boss de Monstres](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
