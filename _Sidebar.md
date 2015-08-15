@@ -1,1 +1,1 @@
-**[INSTRUCTIONS](https://github.com/ZenkoSan/FrenchTranslation/wiki/INSTRUCTIONS)**
+* **[Instructions](https://github.com/ZenkoSan/FrenchTranslation/wiki/INSTRUCTIONS)**
