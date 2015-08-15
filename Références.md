@@ -1,0 +1,1 @@
+Vous pouvez utiliser les termes de la catégorie Références à votre guise pendant la traduction. Nous espérons que cela aidera à uniformiser les appelations utilisées dans les traductions des textes de ToS. (Tests en progression...)
