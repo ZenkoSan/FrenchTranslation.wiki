@@ -1,6 +1,6 @@
 ## Vous souhaiteriez contribuer à la traduction de ToS ?
 
-Voici un guide rapide sur Comment contribuer.
+Voici un guide rapide sur [Comment Contribuer](https://github.com/ZenkoSan/FrenchTranslation/wiki).
 
 Vérifier les Références sur la droite pour les termes utilisés dans ToS.
 
