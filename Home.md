@@ -14,5 +14,5 @@ Par la même occasion, merci d'utiliser le menu Issues sur la droite également 
 
     + Veuillez les considérer comme des noms propres et utilisez des majuscules pour la première lettre de chaque mot. (example: Highlander costume -> Costume Highlander)
     + Veuillez garder des noms courts autant que possible pour qu'ils s'intègrent à l'UI.
-    + Vous pouvez utiliser le menu Issues pour suggérer des modifications pour les noms de référence.
+    + Vous pouvez utiliser le menu Issues pour suggérer des modifications pour les noms de références.
 
