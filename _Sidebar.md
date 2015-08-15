@@ -4,7 +4,7 @@
 * **[Instructions](https://github.com/ZenkoSan/FrenchTranslation/wiki/INSTRUCTIONS)**
 * **[Références](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.-R%C3%A9f%C3%A9rences)**
     * **[Classes](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.1-Classes)**
-    * **[Carte](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
+    * **[Carte](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.2-Cartes)**
     * **[Equipements](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
     * **[Objets](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
     * **[Recettes](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
