@@ -2,7 +2,7 @@
 
 Voici un guide rapide sur [Comment Contribuer](https://github.com/ZenkoSan/FrenchTranslation/wiki/1.-Comment-Contribuer).
 
-Vérifier les Références sur la droite pour les termes utilisés dans ToS.
+Vérifier les [Références](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.-R%C3%A9f%C3%A9rences) sur la droite pour les termes utilisés dans ToS.
 
 Par la même occasion, merci d'utiliser le menu Issues sur la droite également pour prendre part aux discussions, suggestions et commentaires.
 
