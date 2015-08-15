@@ -1,4 +1,4 @@
-* **[Comment contribuer](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
+* **[Comment Contribuer](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
 * **[Instructions](https://github.com/ZenkoSan/FrenchTranslation/wiki/INSTRUCTIONS)**
 * **[Références](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
     * **[Classes](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
