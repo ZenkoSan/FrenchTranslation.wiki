@@ -10,7 +10,8 @@ Nous avons quelques instructions imposées par la communauté GitHub.
 
     3.Veuillez envoyez des requêtes séparées pour chaque fichier.
 
-    4.Indiquez les lignes que vous avez revues dans la partie commentaire de votre requête.
+    4.Indiquez les lignes que vous avez revues dans la partie commentaire
+      de votre requête.
 
     5.Toujours écrire un sommaire.
       Listez les sections que vous avez revues dans ce sommaire.
@@ -27,5 +28,6 @@ Nous avons quelques instructions imposées par la communauté GitHub.
 
     8.Beaucoup de discussions intéressantes sont présentes
       dans la section [Problèmes](https://github.com/Treeofsavior/EnglishTranslation/issues) 
-      Nous vous encourageons à parcourir et chercher dans la section Problèmes si vous rencontrez des difficultés.
+      Nous vous encourageons à parcourir et chercher dans
+      la section Problèmes si vous rencontrez des difficultés.
 
