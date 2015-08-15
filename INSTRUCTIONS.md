@@ -26,8 +26,8 @@ Nous avons quelques instructions imposées par la communauté GitHub.
     7.Ajouté un "x" devant les lignes de code en attente d'être éditées
       de sorte que d'autres contributeurs ne repassent pas après vous.
 
-    8.Beaucoup de discussions intéressantes sont présentes
-      dans la section [Problèmes](https://github.com/Treeofsavior/EnglishTranslation/issues) 
+    8.Beaucoup de discussions intéressantes sont présentes dans la section
+      [test](https://github.com/Treeofsavior/EnglishTranslation/issues) 
       Nous vous encourageons à parcourir et chercher dans
       la section Problèmes si vous rencontrez des difficultés.
 
