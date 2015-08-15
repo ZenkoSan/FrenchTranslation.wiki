@@ -1,1 +1,19 @@
-Welcome to the FrenchTranslation wiki!
+## Vous souhaiteriez contribuer à la traduction de ToS ?
+
+Voici un guide rapide sur Comment contribuer.
+
+Vérifier les Références sur la droite pour les termes utilisés dans ToS.
+
+Par la même occasion, merci d'utiliser le menu Issues sur la droite également pour prendre part aux discussions, suggestions et commentaires.
+
+## Rappels :
+
+    NE PAS MODIFIER les lignes de code (ex: QUEST_LV_0100_20150312_000501, ETC_20150312_000501)
+
+    La balise '{nl}' (new line) commence la traduction sur une nouvelle ligne. Si la traduction d'une ligne est trop longue, utilisez {nl} pour changer de ligne quand cela est nécessaire.
+
+    Concernant les traductions qui se réfèrent à des noms (classes, objets, monstres, etc) :
+        Veuillez les considérer comme des noms propres et utilisez des majuscules pour la première lettre de chaque mot. (example: Highlander costume -> Costume Highlander)
+        Veuillez garder des noms courts autant que possible pour qu'ils s'intègrent à l'UI.
+        Vous pouvez utiliser le menu Issues pour suggérer des modifications pour les noms de référence.
+
