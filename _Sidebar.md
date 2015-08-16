@@ -5,7 +5,7 @@
 * **[Références](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.-R%C3%A9f%C3%A9rences)**
     * **[Classes](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.1.-Classes)**
     * **[Zones](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.2.-Zones)**
-    * **[Equipements](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
+    * **[Equipements](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.3.-Equipements)**
     * **[Objets](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
     * **[Recettes](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
     * **[Tenues](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
