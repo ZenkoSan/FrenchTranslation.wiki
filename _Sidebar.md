@@ -7,9 +7,9 @@
     * **[Zones](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.2.-Zones)**
     * **[Equipements](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.3.-Equipements)**
         * **[Section 1](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.3.1.-Equipement-section-1)**
-        * **[Section 2](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.3.1.-Equipement-section-2)**
-        * **[Section 3](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.3.1.-Equipement-section-3)**
-        * **[Section 4](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.3.1.-Equipement-section-4)**
+        * **[Section 2](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.3.2.-Equipement-section-2)**
+        * **[Section 3](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.3.3.-Equipement-section-3)**
+        * **[Section 4](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.3.4.-Equipement-section-4)**
     * **[Objets](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
     * **[Recettes](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
     * **[Tenues](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
