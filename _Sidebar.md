@@ -10,5 +10,5 @@
     * **[Recettes](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
     * **[Tenues](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
     * **[Compagnons](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
-    * **[Noms](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
+    * **[Noms](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.8.-Noms)**
     * **[Boss de Monstres](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
