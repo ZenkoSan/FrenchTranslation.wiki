@@ -13,6 +13,6 @@
     * **[Objets](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
     * **[Recettes](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
     * **[Tenues](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
-    * **[Objets de Compagnons](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
+    * **[Objets de Compagnons](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.7.-Objets-de-Compagnons)**
     * **[Noms](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.8.-Noms)**
     * **[Boss de Monstres](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
