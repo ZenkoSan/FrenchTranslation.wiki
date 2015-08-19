@@ -4,7 +4,7 @@ Voici un guide rapide sur [Comment Contribuer](https://github.com/ZenkoSan/Frenc
 
 Vérifier les [Références](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.-R%C3%A9f%C3%A9rences) sur la droite pour les termes utilisés dans ToS.
 
-Par la même occasion, merci d'utiliser le menu Issues sur la droite également pour prendre part aux discussions, suggestions et commentaires.
+Par la même occasion, merci d'utiliser le menu [Issues](https://github.com/ZenkoSan/FrenchTranslation/issues) sur la droite également pour prendre part aux discussions, suggestions et commentaires.
 
 ## Rappels : 
 * NE PAS MODIFIER les lignes de code (ex: QUEST_LV_0100_20150312_000501, ETC_20150312_000501)
