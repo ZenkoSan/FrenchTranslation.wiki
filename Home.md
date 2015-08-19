@@ -12,7 +12,7 @@ Par la même occasion, n'hésitez pas à utiliser le menu [Issues](https://githu
 * La balise '{nl}' (new line) commence la traduction sur une nouvelle ligne. Si la traduction d'une ligne est trop longue, utilisez {nl} pour changer de ligne quand cela est nécessaire.
 * Concernant les traductions qui se réfèrent à des noms (classes, objets, monstres, etc) : 
 
-    + Veuillez les considérer comme des noms propres et utilisez des majuscules pour la première lettre de chaque mot. (example: Highlander costume -> Tenue Highlander)
+    + Veuillez les considérer comme des noms propres et utilisez des majuscules pour la première lettre de chaque mot. (example: Highlander costume -> Tenue de Highlander)
     + Veuillez garder des noms courts autant que possible pour qu'ils s'intègrent à l'UI.
     + Vous pouvez utiliser le menu Issues pour suggérer des modifications pour les noms de références.
 
