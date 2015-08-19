@@ -11,7 +11,7 @@
         * **[Section 3](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.3.3.-Equipement-section-3)**
         * **[Section 4](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.3.4.-Equipement-section-4)**
     * **[Objets](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
-    * **[Recettes](https://github.com/ZenkoSan/FrenchTranslation/wiki)**
+    * **[Schémas](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.5.-Sch%C3%A9mas)**
     * **[Tenues](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.6.-Tenues)**
     * **[Equipements Compagnon](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.7.-Equipements-Compagnon)**
     * **[Noms](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.8.-Noms)**
