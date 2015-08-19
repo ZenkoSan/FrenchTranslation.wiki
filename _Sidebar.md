@@ -13,6 +13,6 @@
     * **[Objets](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.4.-Objets)** ![](http://www.moulinex.fr/_ui/desktop/common/img/close-big.png)
     * **[Schémas](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.5.-Sch%C3%A9mas)** ![](http://www.moulinex.fr/_ui/desktop/common/img/close-big.png)
     * **[Tenues](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.6.-Tenues)** ![](http://webdesigningdubai.info/files/Image/check.gif)
-    * **[Equipements Compagnon](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.7.-Equipements-Compagnon)** ![](http://webdesigningdubai.info/files/Image/check.gif)
+    * **[Equipements Compagnon](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.7.-Equipements-Compagnon)** ![](http://www.moulinex.fr/_ui/desktop/common/img/close-big.png)
     * **[Noms](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.8.-Noms)** ![](http://www.eidoscinema.org/img/loupe.png)
     * **[Boss de Monstres](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.9.-Boss-de-Monstres)** ![](http://www.eidoscinema.org/img/loupe.png)
