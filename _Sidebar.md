@@ -3,7 +3,7 @@
 * **[Comment Contribuer](https://github.com/ZenkoSan/FrenchTranslation/wiki/1.-Comment-Contribuer)**
 * **[Instructions](https://github.com/ZenkoSan/FrenchTranslation/wiki/INSTRUCTIONS)**
 * **[Références](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.-R%C3%A9f%C3%A9rences)**
-    * **[Classes](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.1.-Classes)**
+    * **[Classes](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.1.-Classes)** ![](http://www.e-dilik.com/images/ok.png)
     * **[Zones](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.2.-Zones)**
     * **[Equipements](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.3.-Equipements)**
         * **[Section 1](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.3.1.-Equipement-section-1)**
@@ -15,5 +15,4 @@
     * **[Tenues](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.6.-Tenues)**
     * **[Equipements Compagnon](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.7.-Equipements-Compagnon)**
     * **[Noms](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.8.-Noms)**
-    * **<font color="#FF0000">[Boss de Monstres](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.9.-Boss-de-Monstres)</font>**
-<span style="color:red;">example</span>
+    * **[Boss de Monstres](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.9.-Boss-de-Monstres)**
