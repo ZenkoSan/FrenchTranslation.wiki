@@ -15,4 +15,4 @@
     * **[Tenues](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.6.-Tenues)**
     * **[Equipements Compagnon](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.7.-Equipements-Compagnon)**
     * **[Noms](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.8.-Noms)**
-    * **<color='#FF0000'>[Boss de Monstres](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.9.-Boss-de-Monstres)</color>**
+    * **<color=#FF0000>[Boss de Monstres](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.9.-Boss-de-Monstres)</color>**
