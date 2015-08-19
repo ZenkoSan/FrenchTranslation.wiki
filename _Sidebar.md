@@ -16,3 +16,5 @@
     * **[Equipements Compagnon](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.7.-Equipements-Compagnon)**
     * **[Noms](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.8.-Noms)**
     * **<font color="#FF0000">[Boss de Monstres](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.9.-Boss-de-Monstres)</font>**
+
+<font color="red">test</font>
