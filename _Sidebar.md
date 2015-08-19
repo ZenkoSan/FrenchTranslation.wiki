@@ -1,5 +1,5 @@
-## [Home](https://github.com/ZenkoSan/FrenchTranslation/wiki)![]
-(http://webdesigningdubai.info/files/Image/check.gif) Terminé | ![](http://www.eidoscinema.org/img/loupe.png) En cours | ![](http://www.moulinex.fr/_ui/desktop/common/img/close-big.png) Intact
+## [Home](https://github.com/ZenkoSan/FrenchTranslation/wiki)
+![](http://webdesigningdubai.info/files/Image/check.gif) Terminé | ![](http://www.eidoscinema.org/img/loupe.png) En cours | ![](http://www.moulinex.fr/_ui/desktop/common/img/close-big.png) Intact
 * **[Comment Contribuer](https://github.com/ZenkoSan/FrenchTranslation/wiki/1.-Comment-Contribuer)**
 * **[Instructions](https://github.com/ZenkoSan/FrenchTranslation/wiki/INSTRUCTIONS)**
 * **[Références](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.-R%C3%A9f%C3%A9rences)**
