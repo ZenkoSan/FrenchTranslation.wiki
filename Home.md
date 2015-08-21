@@ -1,4 +1,4 @@
-## Vous souhaiteriez contribuer à la traduction de ToS ?
+## Vous souhaitez contribuer à la traduction de ToS ?
 
 Voici un guide rapide sur [Comment Contribuer](https://github.com/ZenkoSan/FrenchTranslation/wiki/1.-Comment-Contribuer).
 
