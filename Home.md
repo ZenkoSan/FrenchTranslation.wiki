@@ -14,5 +14,5 @@ Par la même occasion, n'hésitez pas à utiliser le menu [Issues](https://githu
 
     + Veuillez les considérer comme des noms propres et utilisez des majuscules pour la première lettre de chaque mot. (example: Highlander costume -> Tenue de Highlander)
     + Veuillez garder des noms courts autant que possible pour qu'ils s'intègrent à l'UI.
-    + Vous pouvez utiliser le menu Issues pour suggérer des modifications pour les noms de références.
+    + Vous pouvez utiliser le menu [Issues](https://github.com/ZenkoSan/FrenchTranslation/issues) pour suggérer des modifications pour les noms de références.
 
