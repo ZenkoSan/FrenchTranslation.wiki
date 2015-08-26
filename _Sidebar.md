@@ -10,7 +10,7 @@
         * **[Section 2](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.3.2.-Equipement-section-2)** ![](http://webdesigningdubai.info/files/Image/check.gif)
         * **[Section 3](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.3.3.-Equipement-section-3)** ![](http://webdesigningdubai.info/files/Image/check.gif)
         * **[Section 4](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.3.4.-Equipement-section-4)** ![](http://webdesigningdubai.info/files/Image/check.gif)
-    * **[Objets](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.4.-Objets)** ![](http://www.moulinex.fr/_ui/desktop/common/img/close-big.png)
+    * **[Objets](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.4.-Objets)** ![](http://www.eidoscinema.org/img/loupe.png)
     * **[Schémas](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.5.-Sch%C3%A9mas)** ![](http://webdesigningdubai.info/files/Image/check.gif)
     * **[Tenues](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.6.-Tenues)** ![](http://webdesigningdubai.info/files/Image/check.gif)
     * **[Equipements Comp.](https://github.com/ZenkoSan/FrenchTranslation/wiki/2.7.-Equipements-Compagnon)** ![](http://webdesigningdubai.info/files/Image/check.gif)
